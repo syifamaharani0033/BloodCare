@@ -1,0 +1,33 @@
+/* Penyesuaian warna AdminLTE agar sesuai identitas BloodCare (merah) */
+:root {
+  --bc: #e11d48;
+  --bc-dark: #be123c;
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active {
+  background-color: var(--bc);
+  color: #fff;
+  box-shadow: none;
+}
+.brand-link .brand-text b { color: #fb7185; }
+
+.btn-primary { background-color: var(--bc); border-color: var(--bc); }
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled):active { background-color: var(--bc-dark); border-color: var(--bc-dark); }
+.btn-outline-primary { color: var(--bc); border-color: var(--bc); }
+.btn-outline-primary:hover { background-color: var(--bc); border-color: var(--bc); }
+
+.page-item.active .page-link { background-color: var(--bc); border-color: var(--bc); }
+.page-link { color: var(--bc); }
+.page-link:hover { color: var(--bc-dark); }
+
+.card-primary:not(.card-outline) > .card-header { background-color: var(--bc); }
+.card-primary.card-outline { border-top-color: var(--bc); }
+
+a { color: var(--bc); }
+a:hover { color: var(--bc-dark); }
+
+.table td, .table th { vertical-align: middle; }
+.table .btn-group-actions { white-space: nowrap; }
+.nik-mono { font-family: SFMono-Regular, Menlo, Consolas, monospace; font-size: .85rem; }
