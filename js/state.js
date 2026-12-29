@@ -178,16 +178,6 @@ export const state = {
       tag: 'Aksi Kemanusiaan',
       title: 'Donor Darah, Selamatkan Sesama',
       subtitle: 'Karena setiap tetes darah berarti untuk kehidupan.'
-    },
-    {
-      tag: 'Komunitas Peduli',
-      title: 'Satu Kantong Darah, Harapan Baru',
-      subtitle: 'Ajak keluarga dan rekan Anda bergabung dalam kegiatan donor terdekat.'
-    },
-    {
-      tag: 'Aman & Terjadwal',
-      title: 'Mudah Mendaftar, Nyaman Berbagi',
-      subtitle: 'Catat jadwal kegiatan donor darah favorit Anda bersama BloodCare.'
     }
   ]
 };
