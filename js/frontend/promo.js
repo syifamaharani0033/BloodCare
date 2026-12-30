@@ -123,6 +123,28 @@ export function renderPromoPage() {
         </div>
       </section>
 
+      <!-- Layanan Kami -->
+      <section class="space-y-6">
+        <h2 class="text-2xl sm:text-3xl font-bold text-center text-slate-900">
+          Layanan Kami
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          ${state.services
+            .map(
+              (s) => `
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs space-y-1.5">
+              <h3 class="font-bold text-slate-900">${escapeHtml(s.name)}</h3>
+              <p class="text-sm text-slate-600">${escapeHtml(s.description)}</p>
+              <p class="text-xs text-slate-500">Jadwal: ${escapeHtml(s.schedule || "-")}</p>
+              <p class="text-xs text-slate-500">Lokasi: ${escapeHtml(s.location || "-")}</p>
+            </div>
+          `,
+            )
+            .join("")}
+        </div>
+      </section>
+
       <!-- Testimoni Pendonor -->
       <section class="space-y-6">
         <h2 class="text-2xl sm:text-3xl font-bold text-center text-slate-900">
