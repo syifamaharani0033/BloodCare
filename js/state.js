@@ -9,21 +9,21 @@ export const DEFAULT_DATA = {
       id: 1,
       name: 'Donor Darah Sukarela',
       description: 'Donor darah untuk masyarakat umum.',
-      schedule: 'Setiap hari (08.00 - 20.00 WIB)',
+      schedule: 'Senin - Sabtu',
       location: 'Unit Transfusi & Posko BloodCare'
     },
     {
       id: 2,
       name: 'Cek Kesehatan Gratis',
       description: 'Pemeriksaan kesehatan sebelum donor.',
-      schedule: 'Senin - Minggu (08.00 - 16.00 WIB)',
+      schedule: 'Senin - Sabtu',
       location: 'Klinik Mitra & Mobil Unit'
     },
     {
       id: 3,
       name: 'Konseling Kesehatan',
       description: 'Edukasi dan konsultasi seputar donor darah.',
-      schedule: 'Selasa - Sabtu (09.00 - 15.00 WIB)',
+      schedule: 'Selasa - Sabtu',
       location: 'Pusat Layanan Informasi BloodCare'
     },
     {

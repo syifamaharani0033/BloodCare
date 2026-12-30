@@ -145,6 +145,27 @@ export function renderPromoPage() {
         </div>
       </section>
 
+      <!-- Informasi & Edukasi -->
+      <section class="space-y-6">
+        <h2 class="text-2xl sm:text-3xl font-bold text-center text-slate-900">
+          Informasi & Edukasi
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          ${state.informations
+            .map(
+              (info) => `
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs space-y-1.5">
+              <span class="text-xs font-semibold text-rose-600">${escapeHtml(info.category)}</span>
+              <h3 class="font-bold text-slate-900">${escapeHtml(info.title)}</h3>
+              <p class="text-sm text-slate-600">${escapeHtml(info.summary)}</p>
+            </div>
+          `,
+            )
+            .join("")}
+        </div>
+      </section>
+      
       <!-- Testimoni Pendonor -->
       <section class="space-y-6">
         <h2 class="text-2xl sm:text-3xl font-bold text-center text-slate-900">
